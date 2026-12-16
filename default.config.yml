@@ -127,6 +127,11 @@ homebrew_taps: []
 homebrew_cask_appdir: /Applications
 homebrew_cask_apps: []
 
+# Homebrew won't install from unofficial taps until you trust them. These casks
+# are trusted one by one (not their whole tap) if a category below installs them.
+homebrew_trusted_casks:
+  - notprotonnot/notproton/notproton
+
 # Turn off Homebrew's anonymous analytics (`brew analytics off`).
 homebrew_disable_analytics: true
 
@@ -235,6 +240,8 @@ brew_gaming:
   casks:
     - crossover
     - dolphin
+    # Not signed with an Apple Developer ID; see the README's manual steps.
+    - notprotonnot/notproton/notproton
     - parsec
     - steam
     - virtual-desktop-streamer

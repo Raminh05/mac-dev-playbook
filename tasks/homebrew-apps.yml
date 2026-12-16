@@ -51,6 +51,12 @@
   become: true
   when: "'openjdk@11' in homebrew_all_packages"
 
+- name: Trust casks from unofficial taps.
+  command: "/opt/homebrew/bin/brew trust --cask {{ item }}"
+  register: homebrew_trust
+  changed_when: "'Already trusted' not in homebrew_trust.stdout ~ homebrew_trust.stderr"
+  loop: "{{ homebrew_trusted_casks | intersect(homebrew_all_casks) }}"
+
 - name: Install Homebrew apps.
   community.general.homebrew_cask:
     name: "{{ homebrew_all_casks }}"
