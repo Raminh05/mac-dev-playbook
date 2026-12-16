@@ -165,6 +165,18 @@ brew_web:
   casks:
     - webstorm
 
+# Java 21 (Temurin) is the default; openjdk@11 is linked into
+# /Library/Java/JavaVirtualMachines so macOS and IDEs find it too. Gradle and
+# Maven run on Homebrew's own newer openjdk unless JAVA_HOME is set.
+brew_java:
+  packages:
+    - gradle
+    - maven
+    - openjdk@11
+  casks:
+    - intellij-idea
+    - temurin@21
+
 brew_shell:
   packages:
     - btop

@@ -98,6 +98,7 @@ Everything is installed with Homebrew (`--tags homebrew`), grouped into `brew_<c
 |---|---|---|
 | `dev` | cmake, gh, git, hidapi, libpq, opencode, python@3.15, rustup, uv | Bruno, Claude Code, .NET SDK 10 (includes ASP.NET Core), OrbStack, Rider, XQuartz, Zed |
 | `web` | bun, node@24 | WebStorm |
+| `java` | gradle, maven, openjdk@11 | IntelliJ IDEA, Temurin 21 |
 | `shell` | bat, btop, fastfetch, fish, starship | JetBrains Mono Nerd Font, Stats |
 | `networking` | iperf3, nmap | Tailscale |
 | `media` | ffmpeg, yt-dlp | HandBrake, MakeMKV (from makemkv.com, not Homebrew), Music Presence, VLC |
@@ -146,7 +147,7 @@ Some things can't be automated reliably, so do these by hand after the playbook 
   - **Log out and back in** for the key repeat, Dark mode and Siri settings to take effect. Then check System Settings > Apple Intelligence & Siri shows both turned off.
   - **Terminal font:** in Terminal > Settings > Profiles > Text, set the font to **JetBrainsMono Nerd Font Mono** so starship's prompt icons don't show as boxes (Zed is already set up).
   - **Open at login:** turn on launch at login for Stats, Bitwarden, Tailscale and OrbStack (in each app's settings, or System Settings > General > Login Items).
-  - **Sign in:** Steam, Discord, Tailscale, and JetBrains (Rider and WebStorm; turn on Settings Sync to restore IDE settings).
+  - **Sign in:** Steam, Discord, Tailscale, and JetBrains (IntelliJ IDEA, Rider and WebStorm; turn on Settings Sync to restore IDE settings).
   - **Time Machine:** System Settings > General > Time Machine > Add Backup Disk.
   - **Repos:** the work repos live on the `secrets` drive in `NTP/repos` (personal ones in `Personal/repos`), with the data they use in `NTP/data` (the `CYCLONE_*` variables in `config.fish` point there). Open them from the drive (`~/NTP` links there); run `bun install` or `cargo build` in each first, since `node_modules` and Rust `target` folders weren't copied.
   - **Spotlight on the dev drive:** if `/Volumes/secrets` wasn't plugged in during setup, plug it in and run `ansible-playbook main.yml --tags spotlight` once.

@@ -10,6 +10,7 @@ brew_dev:
     - tailscale-app
     - zed
 brew_web: {}
+brew_java: {}
 brew_shell: {}
 brew_networking: {}
 brew_media: {}

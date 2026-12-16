@@ -43,6 +43,14 @@
     creates: /opt/homebrew/bin/node
   when: "'node@24' in homebrew_all_packages"
 
+- name: Link Java 11 where macOS looks for JDKs.
+  file:
+    src: /opt/homebrew/opt/openjdk@11/libexec/openjdk.jdk
+    dest: /Library/Java/JavaVirtualMachines/openjdk-11.jdk
+    state: link
+  become: true
+  when: "'openjdk@11' in homebrew_all_packages"
+
 - name: Install Homebrew apps.
   community.general.homebrew_cask:
     name: "{{ homebrew_all_casks }}"
