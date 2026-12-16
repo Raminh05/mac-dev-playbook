@@ -196,6 +196,7 @@ brew_networking:
     - nmap
   casks:
     - tailscale-app
+    - wireshark-app
 
 brew_media:
   packages:
@@ -204,6 +205,7 @@ brew_media:
   casks:
     - handbrake-app
     - music-presence
+    - transmission
     - vlc
 
 # MakeMKV's Homebrew cask is disabled, so it's installed from makemkv.com (see
@@ -233,6 +235,7 @@ brew_gaming:
   casks:
     - crossover
     - dolphin
+    - parsec
     - steam
     - virtual-desktop-streamer
 
@@ -248,6 +251,7 @@ direct_app_melonds:
 brew_maker:
   casks:
     - elegoo-slicer
+    - qflipper
     - raspberry-pi-imager
 
 # SDR++ isn't on Homebrew, and only its nightly build supports Apple silicon.
