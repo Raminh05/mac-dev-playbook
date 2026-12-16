@@ -148,6 +148,7 @@ Some things can't be automated reliably, so do these by hand after the playbook 
   - **Terminal font:** in Terminal > Settings > Profiles > Text, set the font to **JetBrainsMono Nerd Font Mono** so starship's prompt icons don't show as boxes (Zed is already set up).
   - **Open at login:** turn on launch at login for Stats, Bitwarden, Tailscale and OrbStack (in each app's settings, or System Settings > General > Login Items).
   - **Sign in:** Steam, Discord, Tailscale, Parsec, and JetBrains (IntelliJ IDEA, Rider and WebStorm; turn on Settings Sync to restore IDE settings).
+  - **CrossOver:** sign in with your CodeWeavers account to unlock it, then restore your bottles from a backup. For CrossOver Preview (optional), download the ARM64 build from the [Preview Center](https://www.codeweavers.com/preview); it doesn't update itself.
   - **NotProton:** it isn't signed with an Apple Developer ID, so macOS blocks it. If you trust it, allow it with `xattr -dr com.apple.quarantine /Applications/NotProton.app`.
   - **REA (reverse engineering, optional):** run `npx rea-agents setup` and choose Claude Code. Native analysis also needs Ghidra or Hopper.
   - **Time Machine:** System Settings > General > Time Machine > Add Backup Disk.
