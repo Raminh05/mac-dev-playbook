@@ -6,19 +6,23 @@
 # The .app inside the download must be named "<name>.app". To upgrade, update
 # url and sha256, and delete the app from /Applications (and the download in
 # /tmp, if it has no sha256).
+- name: "Check whether app is installed: {{ direct_app.name }}"
+  stat:
+    path: "/Applications/{{ direct_app.name }}.app"
+  register: direct_app_stat
+  when: direct_app.url is defined
+
+# Skipped when the app is installed, so a vendor replacing an old release (and
+# breaking its checksum) only affects Macs that still need the app.
 - name: "Download app: {{ direct_app.name }}"
   get_url:
     url: "{{ direct_app.url }}"
     dest: "/tmp/{{ direct_app.name }}.{{ direct_app.archive }}"
     checksum: "{{ ('sha256:' ~ direct_app.sha256) if direct_app.sha256 is defined else omit }}"
     mode: "0644"
-  when: direct_app.url is defined
-
-- name: "Check whether app is installed: {{ direct_app.name }}"
-  stat:
-    path: "/Applications/{{ direct_app.name }}.app"
-  register: direct_app_stat
-  when: direct_app.url is defined
+  when:
+    - direct_app.url is defined
+    - not direct_app_stat.stat.exists
 
 - name: "Install app from zip: {{ direct_app.name }}"
   unarchive:
