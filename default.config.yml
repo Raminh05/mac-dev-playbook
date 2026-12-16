@@ -243,7 +243,7 @@ brew_personal:
     - bitwarden
     - claude
     - discord
-    - ungoogled-chromium
+    - google-chrome
 
 # Steam (gaming) is Intel-only, so install Rosetta 2 first on Apple silicon.
 install_rosetta: true

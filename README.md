@@ -104,7 +104,7 @@ Everything is installed with Homebrew (`--tags homebrew`), grouped into `brew_<c
 | `office` | | Excel, Outlook, PowerPoint, Teams, Word |
 | `gaming` | | CrossOver, Dolphin, melonDS (from GitHub, not Homebrew), Steam, Virtual Desktop Streamer (Rosetta 2 is installed first on Apple silicon) |
 | `maker` | | ElegooSlicer, Raspberry Pi Imager, SDR++ (nightly build from GitHub, not Homebrew) |
-| `personal` | | Bitwarden, Claude, Discord, Ungoogled Chromium |
+| `personal` | | Bitwarden, Claude, Discord, Google Chrome |
 
 Shell: fish is set as the login shell, and its config and functions are installed from `files/fish`. The prompt is [starship](https://starship.rs).
 
