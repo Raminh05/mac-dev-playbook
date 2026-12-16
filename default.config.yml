@@ -214,11 +214,13 @@ brew_media:
     - vlc
 
 # MakeMKV's Homebrew cask is disabled, so it's installed from makemkv.com (see
-# tasks/direct-app.yml). Set to {} to skip.
+# tasks/direct-app.yml). Old links redirect to the newest version, so update url
+# and sha256 after each release; checksums are published at
+# https://www.makemkv.com/download/makemkv-sha-<version>.txt. Set to {} to skip.
 direct_app_makemkv:
   name: MakeMKV
-  url: https://www.makemkv.com/download/makemkv_v1.18.4_osx.dmg
-  sha256: e3adad095fb9344e23870d99fd9770a187816332c5a2aa1b226c0bd4a922867a
+  url: https://www.makemkv.com/download/makemkv_v2.1.0_osx.dmg
+  sha256: 0757119283b4b3f788e0042e82c9919000cab3624fcb1e5f92db1beddd6f0cbb
   archive: dmg
 
 # Lightroom Classic isn't on Homebrew: sign in to Creative Cloud and install it
