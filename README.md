@@ -149,6 +149,7 @@ Some things can't be automated reliably, so do these by hand after the playbook 
   - **Open at login:** turn on launch at login for Stats, Bitwarden, Tailscale and OrbStack (in each app's settings, or System Settings > General > Login Items).
   - **Sign in:** Steam, Discord, Tailscale, Parsec, and JetBrains (IntelliJ IDEA, Rider and WebStorm; turn on Settings Sync to restore IDE settings).
   - **NotProton:** it isn't signed with an Apple Developer ID, so macOS blocks it. If you trust it, allow it with `xattr -dr com.apple.quarantine /Applications/NotProton.app`.
+  - **REA (reverse engineering, optional):** run `npx rea-agents setup` and choose Claude Code. Native analysis also needs Ghidra or Hopper.
   - **Time Machine:** System Settings > General > Time Machine > Add Backup Disk.
   - **Repos:** the work repos live on the `secrets` drive in `NTP/repos` (personal ones in `Personal/repos`), with the data they use in `NTP/data` (the `CYCLONE_*` variables in `config.fish` point there). Open them from the drive (`~/NTP` links there); run `bun install` or `cargo build` in each first, since `node_modules` and Rust `target` folders weren't copied.
   - **Spotlight on the dev drive:** if `/Volumes/secrets` wasn't plugged in during setup, plug it in and run `ansible-playbook main.yml --tags spotlight` once.
