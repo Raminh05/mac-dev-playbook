@@ -2,6 +2,8 @@
 
 This playbook installs and configures the software and macOS settings I use for development on my Mac.
 
+It's based on [Jeff Geerling](https://www.jeffgeerling.com/)'s [mac-dev-playbook](https://github.com/geerlingguy/mac-dev-playbook), adapted for my own setup.
+
 ## Installation
 
 On a fresh Mac, open Terminal and run these in order:
@@ -152,4 +154,4 @@ Some things can't be automated reliably, so do these by hand after the playbook 
 
 ## Credits
 
-Forked from [geerlingguy/mac-dev-playbook](https://github.com/geerlingguy/mac-dev-playbook) by [Jeff Geerling](https://www.jeffgeerling.com/), originally inspired by [MWGriffin/ansible-playbooks](https://github.com/MWGriffin/ansible-playbooks).
+Based on [geerlingguy/mac-dev-playbook](https://github.com/geerlingguy/mac-dev-playbook) by [Jeff Geerling](https://www.jeffgeerling.com/), originally inspired by [MWGriffin/ansible-playbooks](https://github.com/MWGriffin/ansible-playbooks).
