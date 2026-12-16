@@ -9,6 +9,7 @@ brew_dev:
   casks:
     - tailscale-app
     - zed
+brew_web: {}
 brew_shell: {}
 brew_networking: {}
 brew_media: {}

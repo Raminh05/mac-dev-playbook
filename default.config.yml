@@ -137,7 +137,6 @@ homebrew_disable_analytics: true
 # it to {} to skip it.
 brew_dev:
   packages:
-    - bun
     - cmake
     - gh
     - git
@@ -154,9 +153,17 @@ brew_dev:
     - dotnet-sdk
     - orbstack
     - rider
-    - webstorm
     - xquartz
     - zed
+
+# JavaScript and TypeScript. node@24 is linked into /opt/homebrew/bin, which
+# Homebrew doesn't do by itself for versioned packages.
+brew_web:
+  packages:
+    - bun
+    - node@24
+  casks:
+    - webstorm
 
 brew_shell:
   packages:

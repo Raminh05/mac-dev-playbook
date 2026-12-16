@@ -96,7 +96,8 @@ Everything is installed with Homebrew (`--tags homebrew`), grouped into `brew_<c
 
 | Category | Packages | Apps |
 |---|---|---|
-| `dev` | bun, cmake, gh, git, hidapi, libpq, opencode, python@3.15, rustup, uv | Bruno, Claude Code, .NET SDK 10 (includes ASP.NET Core), OrbStack, Rider, WebStorm, XQuartz, Zed |
+| `dev` | cmake, gh, git, hidapi, libpq, opencode, python@3.15, rustup, uv | Bruno, Claude Code, .NET SDK 10 (includes ASP.NET Core), OrbStack, Rider, XQuartz, Zed |
+| `web` | bun, node@24 | WebStorm |
 | `shell` | bat, btop, fastfetch, fish, starship | JetBrains Mono Nerd Font, Stats |
 | `networking` | iperf3, nmap | Tailscale |
 | `media` | ffmpeg, yt-dlp | HandBrake, MakeMKV (from makemkv.com, not Homebrew), Music Presence, VLC |

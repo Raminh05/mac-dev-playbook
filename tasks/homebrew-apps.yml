@@ -36,6 +36,13 @@
     state: present
   when: homebrew_all_packages | length > 0
 
+# Versioned packages are keg-only, so node and npm wouldn't be on the PATH.
+- name: Link Node.js.
+  command: /opt/homebrew/bin/brew link node@24
+  args:
+    creates: /opt/homebrew/bin/node
+  when: "'node@24' in homebrew_all_packages"
+
 - name: Install Homebrew apps.
   community.general.homebrew_cask:
     name: "{{ homebrew_all_casks }}"
