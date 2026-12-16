@@ -36,14 +36,9 @@ jobs:
           ansible-lint
 
   integration:
-    name: Integration
-    runs-on: ${{ matrix.os }}
-    strategy:
-      matrix:
-        os:
-          # Homebrew no longer supports macOS 14 (no bottles), so test 15 and 26.
-          - macos-26
-          - macos-15
+    name: Integration (macOS 27)
+    # GitHub's macOS 27 image; there's no macos-27 label.
+    runs-on: xcode-27
 
     steps:
       - name: Check out the codebase.
